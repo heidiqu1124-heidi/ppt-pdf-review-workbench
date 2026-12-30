@@ -23,3 +23,12 @@ public/pdfjs
 *.njsproj
 *.sln
 *.sw?
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
